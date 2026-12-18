@@ -1,0 +1,911 @@
+﻿
+/* General styles used throughout the website */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Makes movement to page sections smooth */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263746;
+  background: #ffffff;
+  line-height: 1.7;
+}
+
+/* Removes the underline from links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Keeps images inside their parent element */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* This class keeps the content aligned and prevents it from becoming too wide */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Common spacing used between website sections */
+.section-padding {
+  padding: 85px 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+
+/* Header and navigation */
+
+.site-header {
+  background: #ffffff;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Flexbox keeps the logo on the left and menu on the right */
+.navbar {
+  min-height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  color: #123b55;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+/* Changes the colour of the second part of the logo */
+.logo span {
+  color: #159d91;
+}
+
+/* Displays all navigation links in one row */
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.navigation a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #40515e;
+  transition: color 0.3s ease;
+}
+
+/* Changes the link colour when the mouse is over it */
+.navigation a:hover,
+.navigation a.active {
+  color: #159d91;
+}
+
+/* Gives the Book Now link a button appearance */
+.navigation .nav-button {
+  background: #159d91;
+  color: #ffffff;
+  padding: 11px 21px;
+  border-radius: 4px;
+}
+
+.navigation .nav-button:hover {
+  background: #117c73;
+  color: #ffffff;
+}
+
+
+/* Main banner on the homepage */
+
+.hero {
+  min-height: 610px;
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  /* Uses our downloaded hero image as the background */
+  background:
+    url("../images/hero.jpg") center 50% / cover no-repeat;
+
+  color: #ffffff;
+}
+
+/* Adds a dark layer over the image so the white text is easy to read */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 32, 48, 0.85),
+    rgba(7, 32, 48, 0.35)
+  );
+}
+
+/* Keeps the banner text above the dark overlay */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 30px;
+}
+
+.hero-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  color: #b8eee5;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.16;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.hero-content > p {
+  max-width: 570px;
+  font-size: 17px;
+  color: #e2e9ee;
+  margin-bottom: 32px;
+}
+
+/* Keeps the two banner buttons next to each other */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Places the small banner text at the bottom */
+.hero-bottom {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 5%;
+  background: rgba(10, 38, 55, 0.55);
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+
+/* Common button design */
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #159d91;
+  color: #ffffff;
+}
+
+/* Slightly moves the button up when the mouse is over it */
+.btn-primary:hover {
+  background: #117c73;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+  color: #123b55;
+}
+
+.btn-light {
+  background: #ffffff;
+  color: #123b55;
+}
+
+.btn-light:hover {
+  background: #dff4ef;
+  transform: translateY(-2px);
+}
+
+
+/* Introduction section */
+
+.intro h2,
+.section-heading h2,
+.why-us h2 {
+  font-size: 37px;
+  color: #123b55;
+  line-height: 1.3;
+  margin: 10px 0 18px;
+}
+
+/* Highlights the word Special with a different colour */
+.intro h2 span {
+  color: #159d91;
+}
+
+.section-subtitle {
+  display: block;
+  color: #159d91;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.intro-text {
+  max-width: 790px;
+  margin: 0 auto 22px;
+  color: #687984;
+  font-size: 15px;
+}
+
+.text-link {
+  display: inline-block;
+  color: #159d91;
+  font-size: 13px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.text-link:hover {
+  color: #117c73;
+}
+
+
+/* Popular destinations section */
+
+.destinations-section {
+  background: #f5f8fa;
+}
+
+/* Places the section heading and View All link on opposite sides */
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+}
+
+/* CSS Grid arranges the destination cards in three equal columns */
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.destination-card {
+  background: #ffffff;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(18, 59, 85, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Gives the cards a small lift when the mouse is over them */
+.destination-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(18, 59, 85, 0.13);
+}
+
+/* Makes all destination images the same height */
+.destination-card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+}
+
+.destination-info {
+  padding: 24px;
+}
+
+.destination-info > span {
+  color: #159d91;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.destination-info h3 {
+  font-size: 21px;
+  color: #123b55;
+  margin: 7px 0;
+}
+
+.destination-info p {
+  color: #71808a;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.destination-info a {
+  color: #159d91;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.destination-info a:hover {
+  color: #117c73;
+}
+
+
+/* Why choose us section */
+
+.section-description {
+  color: #71808a;
+  font-size: 14px;
+}
+
+/* Uses Grid to display the three feature cards */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 42px;
+}
+
+.feature-card {
+  padding: 32px 25px;
+  background: #ffffff;
+  border: 1px solid #e7edef;
+  border-radius: 7px;
+  transition: border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  border-color: #159d91;
+}
+
+.feature-number {
+  color: #159d91;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: #123b55;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #71808a;
+  font-size: 13px;
+}
+
+
+/* Booking enquiry section near the bottom of the homepage */
+
+.cta-section {
+  background: #123b55;
+  color: #ffffff;
+  padding: 65px 0;
+}
+
+/* Keeps the enquiry text and button side by side */
+.cta-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.cta-section .section-subtitle {
+  color: #80d8cb;
+}
+
+.cta-section h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.cta-section p {
+  color: #d2dfe5;
+  font-size: 14px;
+}
+
+
+/* Footer */
+
+.site-footer {
+  background: #0b293d;
+  color: #ffffff;
+  padding-top: 55px;
+}
+
+/* Grid is used to divide the footer into three parts */
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 45px;
+  padding-bottom: 45px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.footer-content h3 {
+  font-size: 15px;
+  margin-bottom: 17px;
+}
+
+.footer-content p,
+.footer-content a:not(.logo) {
+  display: block;
+  color: #c0d0da;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.footer-links a:hover {
+  color: #159d91;
+}
+
+.footer-about p {
+  max-width: 350px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  text-align: center;
+  padding: 18px;
+}
+
+.footer-bottom p {
+  color: #b7c6d0;
+  font-size: 11px;
+}
+
+
+/* Changes the layout for smaller screens */
+
+@media screen and (max-width: 1000px) {
+
+  /* Places the logo above the navigation when the screen is smaller */
+  .navbar {
+    flex-direction: column;
+    padding: 18px 0;
+  }
+
+  .navigation {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  /* Shows two cards in each row on medium screens */
+  .destination-grid,
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* Extra adjustments for mobile phones */
+@media screen and (max-width: 600px) {
+
+  .navigation {
+    gap: 12px;
+  }
+
+  .navigation a {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+    letter-spacing: -1px;
+  }
+
+  .hero-content > p {
+    font-size: 14px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .intro h2,
+  .section-heading h2,
+  .why-us h2 {
+    font-size: 28px;
+  }
+
+  /* Shows one card per row on mobile screens */
+  .destination-grid,
+  .features-grid,
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .cta-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cta-section h2 {
+    font-size: 26px;
+  }
+
+  .hero-bottom span:last-child {
+    display: none;
+  }
+}
+
+
+/* Styles used by the other pages of our website */
+
+/* Top banner on pages like About Us and Destinations */
+.page-banner {
+  background: #123b55;
+  color: #ffffff;
+  padding: 75px 0;
+}
+
+.page-banner h1 {
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.page-banner p {
+  color: #d2dfe5;
+}
+
+.light-section {
+  background: #f5f8fa;
+}
+
+
+/* Arranges text and images in two columns */
+.content-two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.content-two-column h2 {
+  color: #123b55;
+  font-size: 32px;
+  margin: 10px 0 18px;
+}
+
+.content-two-column p {
+  color: #687984;
+  margin-bottom: 18px;
+}
+
+.content-image {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+/* Lists used for agency services and travel packing tips */
+
+.service-list {
+  margin: 25px 0 30px;
+  padding-left: 25px;
+  color: #647482;
+}
+
+.service-list li {
+  padding: 7px 0;
+}
+
+.service-list li::marker {
+  color: #159d91;
+}
+
+/* Displays the packing list in two columns */
+.packing-list {
+  columns: 2;
+  column-gap: 50px;
+}
+
+
+/* Package comparison table */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 30px;
+}
+
+.package-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  min-width: 650px;
+}
+
+.package-table th {
+  background: #123b55;
+  color: #ffffff;
+  padding: 16px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.package-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e6ecef;
+  color: #526572;
+  font-size: 13px;
+}
+
+/* Highlights a table row when the mouse moves over it */
+.package-table tbody tr:hover {
+  background: #eaf6f4;
+}
+
+.table-note {
+  color: #71808a;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+
+/* Travel tips page */
+
+.tips-list {
+  max-width: 850px;
+  margin: 35px auto 0;
+}
+
+.tip-item {
+  padding: 22px;
+  background: #ffffff;
+  border-left: 4px solid #159d91;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.tip-item h3 {
+  color: #123b55;
+  margin-bottom: 7px;
+}
+
+.tip-item p {
+  color: #71808a;
+  font-size: 13px;
+}
+
+
+/* Video displayed on the destinations page */
+
+.video-container {
+  max-width: 900px;
+  margin: 35px auto 15px;
+  background: #123b55;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.video-container video {
+  width: 100%;
+  display: block;
+  max-height: 500px;
+}
+
+.video-caption {
+  text-align: center;
+  color: #71808a;
+  font-size: 13px;
+}
+
+
+/* Booking page layout and form styling */
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.4fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.booking-information h2 {
+  color: #123b55;
+  font-size: 30px;
+  margin: 10px 0 15px;
+}
+
+.booking-information > p {
+  color: #71808a;
+  margin-bottom: 30px;
+}
+
+.contact-detail {
+  padding: 17px 0;
+  border-bottom: 1px solid #e7edef;
+}
+
+.contact-detail h3 {
+  color: #123b55;
+  font-size: 15px;
+}
+
+.contact-detail p {
+  color: #71808a;
+  font-size: 13px;
+}
+
+.booking-form-container {
+  background: #f5f8fa;
+  border-radius: 8px;
+  padding: 35px;
+}
+
+.booking-form-container h2 {
+  color: #123b55;
+  margin-bottom: 5px;
+}
+
+.booking-form-container > p {
+  color: #71808a;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+/* Places related form fields next to each other */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  margin-bottom: 19px;
+}
+
+.form-group label {
+  display: block;
+  color: #123b55;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 7px;
+}
+
+/* Gives all form fields the same basic appearance */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8e1e5;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #263746;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+/* Highlights the field currently selected by the visitor */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #159d91;
+  box-shadow: 0 0 0 2px rgba(21, 157, 145, 0.1);
+}
+
+.form-submit {
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.form-note {
+  color: #71808a;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+
+/* Responsive layout for the other pages */
+
+@media screen and (max-width: 900px) {
+
+  /* Stacks the text and image when there is not enough screen space */
+  .content-two-column,
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .content-image {
+    height: 320px;
+  }
+
+  .page-banner h1 {
+    font-size: 35px;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+
+  .page-banner {
+    padding: 55px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 30px;
+  }
+
+  .content-two-column h2 {
+    font-size: 26px;
+  }
+
+  /* Shows form fields one below another on mobile */
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-form-container {
+    padding: 22px;
+  }
+
+  /* Changes the packing list from two columns to one */
+  .packing-list {
+    columns: 1;
+  }
+}

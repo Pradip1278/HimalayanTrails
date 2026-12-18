@@ -1,0 +1,207 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send a travel enquiry to Himalayan Trails and plan your next holiday.">
+  <title>Booking Enquiry | Himalayan Trails</title>
+
+  <!-- Connects this page with our main CSS file -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- Website header and navigation menu -->
+<header class="site-header">
+  <div class="container navbar">
+    <a href="index.html" class="logo">Himalayan<span>Trails.</span></a>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="../tips.html">Travel Tips</a>
+      <a href="booking.html" class="nav-button">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Main heading of the booking page -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-subtitle">LET'S PLAN YOUR NEXT JOURNEY</span>
+      <h1>Booking Enquiry</h1>
+      <p>Tell us about your travel plans and preferred destination.</p>
+    </div>
+  </section>
+
+  <!-- Contact information and booking form are placed side by side -->
+  <section class="section-padding">
+    <div class="container booking-layout">
+
+      <!-- Agency contact details -->
+      <div class="booking-information">
+        <span class="section-subtitle">GET IN TOUCH</span>
+        <h2>Start Planning Your Holiday</h2>
+        <p>
+          Interested in one of our destinations or holiday packages?
+          Complete the enquiry form and share your travel requirements.
+        </p>
+
+        <div class="contact-detail">
+          <h3>Our Location</h3>
+          <p>Kathmandu, Nepal</p>
+        </div>
+
+        <div class="contact-detail">
+          <h3>Email Address</h3>
+          <p>info@himalayantrails.com</p>
+        </div>
+
+        <div class="contact-detail">
+          <h3>Phone Number</h3>
+          <p>+977-9800000000</p>
+        </div>
+
+        <div class="contact-detail">
+          <h3>Office Hours</h3>
+          <p>Sunday - Friday: 10:00 AM - 5:00 PM</p>
+        </div>
+      </div>
+
+      <!-- Form where visitors can enter their travel details -->
+      <div class="booking-form-container">
+        <h2>Send Your Enquiry</h2>
+        <p>Please complete the following details.</p>
+
+        <form class="booking-form" action="#" method="get">
+
+          <!-- Full name and email address -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullname">Full Name *</label>
+              <input type="text" id="fullname" name="fullname"
+                     placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email"
+                     placeholder="Enter your email" required>
+            </div>
+          </div>
+
+          <!-- Phone number and destination selection -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone"
+                     placeholder="+977 98XXXXXXXX">
+            </div>
+
+            <div class="form-group">
+              <label for="destination">Preferred Destination *</label>
+              <select id="destination" name="destination" required>
+                <option value="">Select a destination</option>
+                <option value="Nepal">Nepal</option>
+                <option value="Bali">Bali, Indonesia</option>
+                <option value="Thailand">Thailand</option>
+                <option value="Switzerland">Switzerland</option>
+                <option value="Dubai">Dubai, UAE</option>
+                <option value="Japan">Japan</option>
+                <option value="Maldives">Maldives</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Travel date and number of people -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="traveldate">Preferred Travel Date *</label>
+              <input type="date" id="traveldate" name="traveldate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="travellers">Number of Travellers *</label>
+              <input type="number" id="travellers" name="travellers"
+                     min="1" max="50" value="1" required>
+            </div>
+          </div>
+
+          <!-- Visitors can select the type of holiday package -->
+          <div class="form-group">
+            <label for="package">Travel Package</label>
+            <select id="package" name="package">
+              <option value="">Select a package</option>
+              <option value="Family Holiday">Family Holiday</option>
+              <option value="Couple Getaway">Couple Getaway</option>
+              <option value="Adventure Trip">Adventure Trip</option>
+              <option value="Custom Package">Custom Package</option>
+            </select>
+          </div>
+
+          <!-- Text area for any extra travel requirements -->
+          <div class="form-group">
+            <label for="message">Additional Requirements</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Tell us more about your travel plans..."></textarea>
+          </div>
+
+          <!-- Submit button for the enquiry form -->
+          <button type="submit" class="btn btn-primary form-submit">
+            Submit Enquiry
+          </button>
+
+          <!-- Explains the required fields and form limitation -->
+          <p class="form-note">
+            * Required fields. This demonstration form does not send
+            information to a server.
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer with website links and contact information -->
+<footer class="site-footer">
+  <div class="container footer-content">
+
+    <div class="footer-about">
+      <a href="index.html" class="logo footer-logo">Himalayan<span>Trails.</span></a>
+      <p>Discover new destinations, experience different cultures and create memories around the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="about.html">About Us</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a href="../tips.html">Travel Tips</a>
+      <a href="booking.html">Booking Enquiry</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Information</h3>
+      <p>Kathmandu, Nepal</p>
+      <p>info@himalayantrails.com</p>
+      <p>+977-9800000000</p>
+    </div>
+
+  </div>
+
+  <!-- Copyright information -->
+  <div class="footer-bottom">
+    <p>&copy; Developed by Pradip & Melina. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
